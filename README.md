@@ -15,7 +15,6 @@ drone detection range on LRDDv3. We trained one model at each of 320, 480,
 - `trainsize/` - compares each model's N50 with the drone sizes in the
   training labels (Colab).
 - `figs/` - generated figures and tables (CSV and LaTeX).
-- `paper/` - LaTeX sections and bibliography.
 
 ## Running
 
@@ -28,6 +27,3 @@ have them, set `D_` (input folder) and `OUT` (output folder) at the top of
 
     python scripts/make_results.py
 
-## Authors
-
-Vincent Huang, Knut Peterson, David Han (Drexel University)
