@@ -1,0 +1,11 @@
+Check,"alpha, 320-960","alpha, 960-1920",Drop in resamples
+"Headline: paired bootstrap, power law per segment","0.86 [0.74, 1.24]","0.45 [0.33, 0.59]",100%
+Fit B on each segment (step 7),"0.92 [0.71, 1.22]","0.51 [0.37, 0.69]",-
+Stricter matching: IoU >= 0.5,"0.85 [0.72, 1.17]","0.49 [0.36, 0.66]",100%
+Fixed threshold 0.25,"0.96 [0.85, 1.39]","0.42 [0.32, 0.55]",100%
+Fit range one bin narrower (320 unchanged),"0.87 [0.74, 1.26]","0.44 [0.33, 0.57]",100%
+Fit range one bin wider,"0.90 [0.72, 1.25]","0.44 [0.34, 0.57]",100%
+No fit-range cutoff,"0.95 [0.75, 1.30]","0.42 [0.32, 0.55]",100%
+Leave one flight out (33 runs),0.81-0.90,0.42-0.47,100% of runs
+1920 model at epoch 20 / 30 / 40 / best (49),-,0.57 / 0.56 / 0.50 / 0.45,-
+Measured R50 in place of N50 (32 flights with range),"1.30 [0.89, 2.31]","0.48 [0.33, 0.66]",100%

@@ -1,0 +1,10 @@
+\begin{tabular}{ll}
+\toprule
+Control & Result \\
+\midrule
+Architecture at 960: YOLO11m vs YOLO26m (threshold 0.25) & N50 6.32 vs 6.33 px; difference +0.01 [-0.23, +0.15]; same latency \\
+Training seed at 960: seed 0 vs seed 1 (threshold 0.25) & N50 6.33 vs 6.20 px (2\%); drone mAP50 0.6232 vs 0.6237 \\
+1920 checkpoints: epoch 20 / 30 / 40 / best (49) & N50 9.01 / 9.10 / 9.47 / 9.78 px (val threshold): rises with training \\
+First 1280 run (diverged after epoch 14) vs clean rerun & Drone mAP50 0.691 vs 0.688; rerun used in all results \\
+\bottomrule
+\end{tabular}
